@@ -369,6 +369,7 @@ Container hardening, runtime security, policy, compliance, and forensics. Self-h
 - [Trend Micro DeepSecurity](https://www.trendmicro.com/en_us/business/products/hybrid-cloud/deep-security.html) - :yen: Trend Micro DeepSecurity offers runtime protection for container workloads and hosts as well as preruntime scanning of images to identify vulnerabilities, malware and content such as hardcoded secrets.
 
 ## User Interfaces
+- [NoctHost Caddyfile Generator](https://nocthost.com/tools/caddyfile-generator) - Free browser-based Caddyfile generator for Docker reverse proxy and SPA setups with automatic HTTPS, HSTS, compression, and JSON log rotation.
 
 ### Desktop
 
